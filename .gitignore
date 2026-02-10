@@ -1,0 +1,30 @@
+# --- Arquivos compilados (Binários) ---
+target/
+*.class
+
+# --- IntelliJ IDEA (Configurações da sua máquina) ---
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# --- Eclipse / VS Code (Caso abra em outro editor) ---
+.classpath
+.project
+.settings/
+.vscode/
+
+# --- Logs e Arquivos Temporários ---
+*.log
+*.log.*
+/logs
+
+# --- Sistema Operacional (Lixo do Windows/Mac) ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# --- Segredos e Variáveis de Ambiente ---
+# (IMPORTANTE: Nunca suba senhas reais para o GitHub)
+.env

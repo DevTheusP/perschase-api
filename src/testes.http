@@ -1,0 +1,18 @@
+### 1. LISTAR (GET) - Veja o que tem no banco antes
+GET http://localhost:8080/transacoes
+
+### 2. CRIAR (POST) - Deve retornar 201 Created
+POST http://localhost:8080/transacoes
+Content-Type: application/json
+
+{
+  "descricao": "Teste de Delete",
+  "valor": 100.00
+}
+
+### 3. DELETAR (DELETE) - Deve retornar 204 No Content
+# ATENÇÃO: Troque o '1' pelo ID que foi gerado no passo 2!
+DELETE http://localhost:8080/transacoes/6
+
+### 4. CONFIRMAR (GET) - O item deve ter sumido
+GET http://localhost:8080/transacoes
