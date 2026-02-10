@@ -2,7 +2,7 @@
 
 API REST para gestão financeira pessoal (SaaS), desenvolvida com foco em boas práticas de arquitetura e código limpo.
 
-## 🚀 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 - **Java 21** (LTS)
 - **Spring Boot 3** (Framework Web)
@@ -12,7 +12,7 @@ API REST para gestão financeira pessoal (SaaS), desenvolvida com foco em boas p
 - **Bean Validation** (Segurança e validação de dados)
 - **Maven** (Gerenciador de Dependências)
 
-## ⚙ Arquitetura
+##  Arquitetura
 
 O projeto segue a arquitetura em camadas (**Layered Architecture**):
 1.  **Controller:** Camada responsável apenas pela comunicação HTTP (REST).
